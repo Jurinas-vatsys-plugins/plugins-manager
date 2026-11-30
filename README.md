@@ -19,7 +19,7 @@ Each format updates itself from the same format.
 - Disable/enable plugins (renames DLLs to `*.dll.disabled`) and remove them, with a confirmation prompt
 - Install from ZIP: installs a ZIP of an organisation plugin downloaded elsewhere, after a disclaimer that the safety of its files is not guaranteed; other ZIPs and source-code archives are refused
 - Offers to restart as administrator when Windows denies access to a plugin folder (e.g. vatSys under Program Files)
-- Updates itself: when a new release is out, **Update now** downloads the asset of the format you run, swaps the files and restarts
+- Updates itself: when a new release is out, *Update now* downloads the asset of the format you run, swaps the files and restarts
 - Unblocks plugin DLLs automatically (same as PowerShell `Unblock-File`), so vatSys can load downloaded files
 
 Plugin versions come from the Jurina API (`https://api.jurina.org/v1/vatsys-plugins/plugins`), which checks GitHub hourly. Files are downloaded directly from the GitHub releases.
